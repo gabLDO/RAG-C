@@ -1,0 +1,661 @@
+{
+    "experiment_name": "Energy-RAG",
+    "run_name": "V2 - Fixed-size Token Chunking (192 tokens, 15% overlap)",
+    "file_name": "v2_token_192_overlap_29.json",
+    "parametros": {
+        "version": "v2",
+        "architecture": "naive_rag",
+        "parser": "docling-parse",
+        "chunking": "fixed_size_tokens",
+        "tokenizer": "cl100k_base",
+        "chunk_size": 192,
+        "chunk_overlap": 29,
+        "overlap_percent": 15,
+        "stride": 163,
+        "embedding_model": "text-embedding-3-small",
+        "embedding_dimension": 1536,
+        "retrieval": "cosine_similarity",
+        "top_k": 5,
+        "dataset_split": "dev",
+        "total_chunks": 516
+    },
+    "metricas": {
+        "total_perguntas": 27,
+        "hit_rate": 0.8888888888888888,
+        "recall": 0.8271604938271605,
+        "precision": 0.37037037037037035,
+        "mrr": 0.7191358024691357,
+        "latencia_media": 0.34885164151849796
+    },
+    "resultados": [
+        {
+            "id": "Q001",
+            "pergunta": "Até qual tensão nominal uma instalação é considerada de baixa tensão segundo esta especificação?",
+            "categoria": "definicoes_conceitos",
+            "dificuldade": "facil",
+            "paginas_esperadas": [
+                9
+            ],
+            "paginas_recuperadas": [
+                69,
+                23,
+                23,
+                8,
+                7
+            ],
+            "metricas": {
+                "hit": 0,
+                "recall": 0.0,
+                "precision": 0.0,
+                "reciprocal_rank": 0
+            },
+            "latencia_segundos": 0.5391668610000124
+        },
+        {
+            "id": "Q002",
+            "pergunta": "Como o documento define a carga instalada de uma unidade consumidora e em que unidade ela é expressa?",
+            "categoria": "definicoes_conceitos",
+            "dificuldade": "facil",
+            "paginas_esperadas": [
+                10
+            ],
+            "paginas_recuperadas": [
+                34,
+                20,
+                21,
+                19,
+                16
+            ],
+            "metricas": {
+                "hit": 0,
+                "recall": 0.0,
+                "precision": 0.0,
+                "reciprocal_rank": 0
+            },
+            "latencia_segundos": 0.3906943969996064
+        },
+        {
+            "id": "Q005",
+            "pergunta": "Qual a diferença entre ramal de conexão e ramal de entrada, considerando quem instala cada um e entre quais pontos?",
+            "categoria": "definicoes_conceitos",
+            "dificuldade": "media",
+            "paginas_esperadas": [
+                13
+            ],
+            "paginas_recuperadas": [
+                46,
+                13,
+                2,
+                61,
+                72
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.2,
+                "reciprocal_rank": 0.5
+            },
+            "latencia_segundos": 0.2708324689992878
+        },
+        {
+            "id": "Q007",
+            "pergunta": "Que tensões de fornecimento em rede subterrânea podem ser encontradas na área da Enel São Paulo e em que situação se aplica cada uma?",
+            "categoria": "multi_hop",
+            "dificuldade": "dificil",
+            "paginas_esperadas": [
+                18,
+                19
+            ],
+            "paginas_recuperadas": [
+                19,
+                20,
+                20,
+                20,
+                22
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 0.5,
+                "precision": 0.2,
+                "reciprocal_rank": 1.0
+            },
+            "latencia_segundos": 0.3796070329999566
+        },
+        {
+            "id": "Q008",
+            "pergunta": "Na Enel Rio, para fornecimento bifásico (tipo B) em rede aérea, qual a faixa de carga instalada admitida e a potência máxima do maior motor?",
+            "categoria": "interpretacao_tabelas",
+            "dificuldade": "media",
+            "paginas_esperadas": [
+                21,
+                22
+            ],
+            "paginas_recuperadas": [
+                22,
+                22,
+                21,
+                22,
+                27
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.8,
+                "reciprocal_rank": 1.0
+            },
+            "latencia_segundos": 0.425848097999733
+        },
+        {
+            "id": "Q009",
+            "pergunta": "Um cliente da Enel Rio atendido por rede aérea 127/220 V pede ligação nova com 18 kW de carga instalada. Qual tipo de fornecimento se aplica, qual o disjuntor e o ramal de conexão mínimos e o pedido exige análise de viabilidade da rede?",
+            "categoria": "multi_hop",
+            "dificuldade": "dificil",
+            "paginas_esperadas": [
+                22,
+                34,
+                60
+            ],
+            "paginas_recuperadas": [
+                20,
+                22,
+                21,
+                22,
+                47
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 0.3333333333333333,
+                "precision": 0.4,
+                "reciprocal_rank": 0.5
+            },
+            "latencia_segundos": 0.307674114999827
+        },
+        {
+            "id": "Q010",
+            "pergunta": "Um motor trifásico de 7,5 CV pode ser acionado por partida direta? Se não, o que deve ser usado?",
+            "categoria": "requisitos_tecnicos",
+            "dificuldade": "facil",
+            "paginas_esperadas": [
+                24
+            ],
+            "paginas_recuperadas": [
+                24,
+                22,
+                23,
+                22,
+                24
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.4,
+                "reciprocal_rank": 1.0
+            },
+            "latencia_segundos": 0.3753655919999801
+        },
+        {
+            "id": "Q011",
+            "pergunta": "Em uma conexão temporária de 60 dias para um evento, a distribuidora é obrigada a instalar medição? Se não houver medidor, como o consumo é faturado?",
+            "categoria": "requisitos_tecnicos",
+            "dificuldade": "dificil",
+            "paginas_esperadas": [
+                25
+            ],
+            "paginas_recuperadas": [
+                25,
+                25,
+                53,
+                29,
+                53
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.4,
+                "reciprocal_rank": 1.0
+            },
+            "latencia_segundos": 0.3550271439999051
+        },
+        {
+            "id": "Q012",
+            "pergunta": "Para uma ligação individual em via pública atendida por rede subterrânea 127/220 V, qual a carga instalada máxima, quais tipos de fornecimento são admitidos e a partir de que carga se deve considerar conexão bifásica?",
+            "categoria": "interpretacao_tabelas",
+            "dificuldade": "dificil",
+            "paginas_esperadas": [
+                27
+            ],
+            "paginas_recuperadas": [
+                26,
+                27,
+                47,
+                27,
+                26
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.4,
+                "reciprocal_rank": 0.5
+            },
+            "latencia_segundos": 0.3487799239992455
+        },
+        {
+            "id": "Q013",
+            "pergunta": "Em uma unidade consumidora com bomba de incêndio, em que ponto da entrada o conjunto motor-bomba deve ser ligado e como a proteção dele deve ser identificada?",
+            "categoria": "requisitos_tecnicos",
+            "dificuldade": "media",
+            "paginas_esperadas": [
+                27
+            ],
+            "paginas_recuperadas": [
+                27,
+                28,
+                27,
+                54,
+                55
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.4,
+                "reciprocal_rank": 1.0
+            },
+            "latencia_segundos": 0.3799305769998682
+        },
+        {
+            "id": "Q015",
+            "pergunta": "Um consumidor atendido em baixa tensão quer instalar um grupo gerador de emergência. Que obrigações perante a distribuidora o documento impõe, incluindo documentação técnica e sinalização?",
+            "categoria": "multi_hop",
+            "dificuldade": "dificil",
+            "paginas_esperadas": [
+                29,
+                31
+            ],
+            "paginas_recuperadas": [
+                29,
+                29,
+                29,
+                29,
+                34
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 0.5,
+                "precision": 0.8,
+                "reciprocal_rank": 1.0
+            },
+            "latencia_segundos": 0.3387972720001926
+        },
+        {
+            "id": "Q016",
+            "pergunta": "Em quais situações o documento exige apresentar à distribuidora documento de responsabilidade técnica pelo projeto e execução do padrão de entrada?",
+            "categoria": "requisitos_tecnicos",
+            "dificuldade": "dificil",
+            "paginas_esperadas": [
+                31
+            ],
+            "paginas_recuperadas": [
+                31,
+                33,
+                33,
+                31,
+                33
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.4,
+                "reciprocal_rank": 1.0
+            },
+            "latencia_segundos": 0.38933767399976205
+        },
+        {
+            "id": "Q018",
+            "pergunta": "Depois que a distribuidora libera o projeto do padrão de entrada, por quanto tempo ele vale para execução?",
+            "categoria": "especificacoes_numericas",
+            "dificuldade": "facil",
+            "paginas_esperadas": [
+                33
+            ],
+            "paginas_recuperadas": [
+                33,
+                33,
+                35,
+                35,
+                16
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.4,
+                "reciprocal_rank": 1.0
+            },
+            "latencia_segundos": 0.3823889240002245
+        },
+        {
+            "id": "Q022",
+            "pergunta": "Qual o vão livre máximo permitido para o ramal de conexão aéreo entre a derivação da rede e o ponto de conexão?",
+            "categoria": "especificacoes_numericas",
+            "dificuldade": "facil",
+            "paginas_esperadas": [
+                38
+            ],
+            "paginas_recuperadas": [
+                46,
+                71,
+                38,
+                38,
+                70
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.4,
+                "reciprocal_rank": 0.3333333333333333
+            },
+            "latencia_segundos": 0.38923309199981304
+        },
+        {
+            "id": "Q023",
+            "pergunta": "Como se calcula o engastamento do poste particular, e qual o comprimento e o engastamento exigidos quando o ponto de conexão fica do lado oposto da rua em relação à posteação da distribuidora?",
+            "categoria": "especificacoes_numericas",
+            "dificuldade": "media",
+            "paginas_esperadas": [
+                40
+            ],
+            "paginas_recuperadas": [
+                40,
+                77,
+                40,
+                72,
+                41
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.4,
+                "reciprocal_rank": 1.0
+            },
+            "latencia_segundos": 0.3902078580003945
+        },
+        {
+            "id": "Q025",
+            "pergunta": "Em que condições a edificação pode usar pontalete em vez de poste particular para fixar o ramal de conexão?",
+            "categoria": "requisitos_tecnicos",
+            "dificuldade": "media",
+            "paginas_esperadas": [
+                41
+            ],
+            "paginas_recuperadas": [
+                41,
+                72,
+                39,
+                39,
+                41
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.4,
+                "reciprocal_rank": 1.0
+            },
+            "latencia_segundos": 0.34137634099988645
+        },
+        {
+            "id": "Q026",
+            "pergunta": "No ramal de entrada de um padrão atendido por rede aérea, quais cores podem ser usadas nos condutores fase e qual cor é exigida para o neutro?",
+            "categoria": "requisitos_tecnicos",
+            "dificuldade": "facil",
+            "paginas_esperadas": [
+                43
+            ],
+            "paginas_recuperadas": [
+                47,
+                43,
+                43,
+                47,
+                43
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.6,
+                "reciprocal_rank": 0.5
+            },
+            "latencia_segundos": 0.3309603160005281
+        },
+        {
+            "id": "Q029",
+            "pergunta": "Na rede subterrânea, os condutores do ramal de conexão podem ser enterrados diretamente no solo? Podem ter emendas até o ponto de conexão?",
+            "categoria": "requisitos_tecnicos",
+            "dificuldade": "media",
+            "paginas_esperadas": [
+                45,
+                46
+            ],
+            "paginas_recuperadas": [
+                45,
+                46,
+                47,
+                47,
+                46
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.6,
+                "reciprocal_rank": 1.0
+            },
+            "latencia_segundos": 0.29022560700013855
+        },
+        {
+            "id": "Q031",
+            "pergunta": "Por quais motivos uma caixa de medição pode ser recusada quanto ao fabricante e à idade do produto?",
+            "categoria": "requisitos_tecnicos",
+            "dificuldade": "media",
+            "paginas_esperadas": [
+                50
+            ],
+            "paginas_recuperadas": [
+                50,
+                16,
+                52,
+                16,
+                9
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.2,
+                "reciprocal_rank": 1.0
+            },
+            "latencia_segundos": 0.31458298500001547
+        },
+        {
+            "id": "Q032",
+            "pergunta": "Que tipo de caixa de medição é indicado para uma ligação trifásica com medição direta de até 100 A?",
+            "categoria": "interpretacao_tabelas",
+            "dificuldade": "facil",
+            "paginas_esperadas": [
+                51
+            ],
+            "paginas_recuperadas": [
+                51,
+                52,
+                52,
+                50,
+                52
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.2,
+                "reciprocal_rank": 1.0
+            },
+            "latencia_segundos": 0.3090842060000796
+        },
+        {
+            "id": "Q033",
+            "pergunta": "Quais as dimensões e a espessura de chapa da caixa de medição tipo H?",
+            "categoria": "interpretacao_tabelas",
+            "dificuldade": "media",
+            "paginas_esperadas": [
+                52
+            ],
+            "paginas_recuperadas": [
+                50,
+                52,
+                9,
+                51,
+                52
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.4,
+                "reciprocal_rank": 0.5
+            },
+            "latencia_segundos": 0.3411467529995207
+        },
+        {
+            "id": "Q036",
+            "pergunta": "Que tipo de disjuntor deve fazer a proteção geral de uma ligação bifásica? Disjuntores com ajuste de corrente são aceitos?",
+            "categoria": "requisitos_tecnicos",
+            "dificuldade": "facil",
+            "paginas_esperadas": [
+                54
+            ],
+            "paginas_recuperadas": [
+                54,
+                42,
+                54,
+                151,
+                155
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.4,
+                "reciprocal_rank": 1.0
+            },
+            "latencia_segundos": 0.2873696159995234
+        },
+        {
+            "id": "Q042",
+            "pergunta": "No dimensionamento da entrada de serviço em rede aérea 127/220 V, que disjuntor, potência disponibilizada e condutores correspondem ao tipo de fornecimento A2?",
+            "categoria": "interpretacao_tabelas",
+            "dificuldade": "media",
+            "paginas_esperadas": [
+                60,
+                61
+            ],
+            "paginas_recuperadas": [
+                64,
+                65,
+                58,
+                42,
+                37
+            ],
+            "metricas": {
+                "hit": 0,
+                "recall": 0.0,
+                "precision": 0.0,
+                "reciprocal_rank": 0
+            },
+            "latencia_segundos": 0.3390011850005976
+        },
+        {
+            "id": "Q043",
+            "pergunta": "No sistema delta com neutro 120/240 V da Enel SP, que disjuntor, ramal de conexão, ramal de entrada e potência máxima do maior motor trifásico correspondem ao tipo B8/C8, e a medição é direta ou indireta?",
+            "categoria": "interpretacao_tabelas",
+            "dificuldade": "dificil",
+            "paginas_esperadas": [
+                63
+            ],
+            "paginas_recuperadas": [
+                63,
+                22,
+                22,
+                64,
+                66
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.2,
+                "reciprocal_rank": 1.0
+            },
+            "latencia_segundos": 0.3063750480005183
+        },
+        {
+            "id": "Q045",
+            "pergunta": "Num padrão de entrada em via pública atendido por rede aérea (Desenho 10), a que altura do solo deve ficar a parte inferior da caixa de medição e que espaço deve haver para a leitura?",
+            "categoria": "especificacoes_numericas",
+            "dificuldade": "media",
+            "paginas_esperadas": [
+                97
+            ],
+            "paginas_recuperadas": [
+                58,
+                50,
+                101,
+                97,
+                58
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.2,
+                "reciprocal_rank": 0.25
+            },
+            "latencia_segundos": 0.2793964290003714
+        },
+        {
+            "id": "Q049",
+            "pergunta": "Na sala da cabine de barramentos, qual a distância máxima de percurso até o transformador da distribuidora e quais os espaços mínimos de circulação e de abertura de portas?",
+            "categoria": "especificacoes_numericas",
+            "dificuldade": "dificil",
+            "paginas_esperadas": [
+                152,
+                153
+            ],
+            "paginas_recuperadas": [
+                154,
+                154,
+                152,
+                153,
+                153
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.6,
+                "reciprocal_rank": 0.3333333333333333
+            },
+            "latencia_segundos": 0.3242956320000303
+        },
+        {
+            "id": "Q050",
+            "pergunta": "Na proteção contra fuga ou falta à terra da cabine de barramentos (fornecimento em 220/380 V), qual o limite de ajuste da corrente de graduação dos relés que atuam nos disjuntores de entrada e nos de saída?",
+            "categoria": "especificacoes_numericas",
+            "dificuldade": "dificil",
+            "paginas_esperadas": [
+                155
+            ],
+            "paginas_recuperadas": [
+                155,
+                151,
+                155,
+                155,
+                54
+            ],
+            "metricas": {
+                "hit": 1,
+                "recall": 1.0,
+                "precision": 0.6,
+                "reciprocal_rank": 1.0
+            },
+            "latencia_segundos": 0.29228917300042667
+        }
+    ]
+}
