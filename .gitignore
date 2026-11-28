@@ -1,0 +1,104 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+*.egg-info/
+.eggs/
+venv/
+.venv/
+env/
+.env/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+
+# Secrets and local configuration
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+
+# MLflow and generated experiment artifacts
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.sqlite
+artifacts/
+
+# Generated data, embeddings, vector indexes, and model caches
+data/raw/
+data/processed/
+embeddings/
+vector_store/
+vector_stores/
+chroma/
+chroma_db/
+faiss.index
+*.faiss
+*.index
+*.embedding
+*.embeddings
+*.parquet
+*.arrow
+*.joblib
+*.pkl
+*.pickle
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.model
+*.bin
+
+# Raw documents
+*.pdf
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+*.mdb
+
+# Native build output
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.class
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
