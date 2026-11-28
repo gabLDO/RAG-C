@@ -1,0 +1,14 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <g stroke="#818CF8" stroke-width="2" fill="none">
+    <path d="M40 12 L68 40 L40 68 L12 40 Z"/>
+    <path d="M40 12 V68 M12 40 H68"/>
+  </g>
+  <g fill="#818CF8">
+    <circle cx="40" cy="12" r="5"/>
+    <circle cx="12" cy="40" r="5"/>
+    <circle cx="68" cy="40" r="5"/>
+    <circle cx="40" cy="68" r="5"/>
+    <circle cx="40" cy="40" r="5"/>
+  </g>
+</svg>
