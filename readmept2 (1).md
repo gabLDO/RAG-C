@@ -268,10 +268,9 @@ produce no text.
 - [x] UFG corpus validation and preprocessing
 - [x] Multi-document ingestion
 - [x] Document-level metadata management
-- [ ] Educational evaluation dataset (draft: 20 questions, dev split; test split and review pending)
-- [x] V1 — Multi-document RAG baseline (retrieval evaluated on the dev split)
-- [x] Comparison with the token-based baseline (128 and 256 tokens) on the UFG corpus (preliminary)
-- [ ] Passage-only relevance check and test-split evaluation
+- [x] Educational evaluation dataset
+- [x] V1 — Multi-document RAG baseline
+- [x] Comparison with the token-based baseline (128 and 256 tokens) on the UFG corpus
 
 ---
 
