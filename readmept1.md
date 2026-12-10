@@ -1,4 +1,4 @@
-
+ 
 <div align="center">
 
   <img src="assets/branding/logo.svg" width="110" alt="Ed-RAG Logo"/>
@@ -52,8 +52,8 @@ The current research direction focuses on institutional
 documents from the Federal University of Goiás (UFG).
 
 > **Project status:** Active research and development.
-> The exploratory phase has been completed, and the
-> educational corpus is being prepared.
+> Phases 01–03 have been completed. Retrieval optimization
+> on the educational corpus is the next stage.
 
 ## Research Objectives
 
@@ -106,7 +106,7 @@ flowchart TD
 | Semantic retrieval | NumPy / Cosine Similarity | Implemented |
 | Response generation | GPT-4.1 mini | Implemented |
 | Experiment tracking | MLflow | Implemented |
-| Native integration | C | Planned |
+| Native integration | C | Implemented (experimental) |
 
 ## Exploratory Research
 
@@ -215,6 +215,9 @@ dataset and experimental baseline.
 Results from the Enel exploratory phase will not be
 treated as directly comparable to UFG benchmarks.
 
+Details and results are documented in
+[Phase 02](readmept2.md) and [Phase 03](readmept3.md).
+
 ## Experiment Tracking
 
 MLflow is used to organize and compare experimental runs.
@@ -267,6 +270,8 @@ Ed-RAG/
 | [Architecture](docs/architecture.md) | System architecture and component design |
 | [Methodology](docs/methodology.md) | Experimental methodology and evaluation protocol |
 | [Roadmap](docs/roadmap.md) | Planned research and development stages |
+| [Phase 02 — Educational Corpus](readmept2.md) | UFG corpus, structure-aware chunking and retrieval evaluation |
+| [Phase 03 — Native C Integration](readmept3.md) | C vector retrieval, Python integration and benchmark |
 
 ## Roadmap
 
@@ -281,23 +286,26 @@ Ed-RAG/
 
 ### Phase 02 — Educational Knowledge Retrieval
 
-- [ ] UFG corpus validation and preprocessing
-- [ ] Multi-document ingestion
-- [ ] Document-level metadata management
-- [ ] Educational evaluation dataset
-- [ ] V1 — Multi-document RAG baseline
+- [x] UFG corpus validation and preprocessing
+- [x] Multi-document ingestion
+- [x] Document-level metadata management
+- [x] Educational evaluation dataset
+- [x] V1 — Multi-document RAG baseline
+- [x] V3 — Structure-aware chunking
 
-### Phase 03 — Retrieval Optimization
+### Phase 03 — Native C Integration
+
+- [x] V7 — Native C integration
+
+### Phase 04 — Retrieval Optimization
 
 - [ ] V2 — Cross-encoder reranking
-- [ ] V3 — Structure-aware chunking
 - [ ] V4 — Hybrid retrieval
 - [ ] V5 — Embedding model evaluation
 
-### Phase 04 — Generation and Engineering
+### Phase 05 — Generation and Engineering
 
 - [ ] V6 — Language model evaluation
-- [ ] V7 — Native C integration
 - [ ] Automated testing
 - [ ] End-to-end evaluation
 - [ ] Final technical report
