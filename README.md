@@ -31,6 +31,13 @@
 
 ---
 
+<a href="https://youtu.be/tY3cqPOHDOw" target="_blank">
+  <img src="https://img.youtube.com/vi/tY3cqPOHDOw/maxresdefault.jpg" width="720" alt="Assista à demonstração do Ed-RAG no YouTube"/>
+</a>
+<p><sub>▶ Clique na imagem para assistir à demonstração no YouTube</sub></p>
+
+---
+
 ## Overview
 
 Ed-RAG is a research-oriented Retrieval-Augmented Generation
